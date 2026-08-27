@@ -1,0 +1,1234 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ChatGPT//LU Juridiska Fakultate//LV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LU Juridiskā fakultāte — 2026./2027. rudens
+X-WR-TIMEZONE:Europe/Riga
+BEGIN:VTIMEZONE
+TZID:Europe/Riga
+X-LIC-LOCATION:Europe/Riga
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+TZNAME:EEST
+DTSTART:19700329T030000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+TZNAME:EET
+DTSTART:19701025T040000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4c25545a-8e42-4ead-bc57-7aad75c8d1d2@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260901T083000
+DTEND;TZID=Europe/Riga:20260901T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Pirkuma līgums\, pušu tiesības un pienākumi\, būtiskās sastāvdaļas\nPasniedzējs: J.Kārkliņš
+END:VEVENT
+BEGIN:VEVENT
+UID:edbd1cd2-ab6c-4fc0-b815-8ec803a09424@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260901T143000
+DTEND;TZID=Europe/Riga:20260901T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Radniecība. Saderināšanās. Laulības noslēgšana. Tās būtība\, forma un tiesiskās sekas. Laulības jēdziens spēkā esošajās tiesībās. Laulības noslēgšanas forma. Laulības noslēgšanas noteikumi. Laulājamo vecums. Šķēršļi laulības noslēgšanai. Svainība. Partnerība.\nPasniedzējs: A.Reide\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:89ceacc6-3975-478d-8ef3-a3c76a1b1a61@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260902T083000
+DTEND;TZID=Europe/Riga:20260902T100000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 1. Dzīvokļu tiesību vispārējais raksturojums.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:f1cdb039-b464-4fe2-8deb-c612fe8cdcdb@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260902T103000
+DTEND;TZID=Europe/Riga:20260902T120000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 2. Dzīvojamo telpu īres attiecību pamatnoteikumi.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:9c28f384-bfd7-4d0b-8afb-3bf58c6e2195@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260902T123000
+DTEND;TZID=Europe/Riga:20260902T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 1. Ievads administratīvajās tiesībās. (Administratīvo tiesību jēdziens. Publisko un privāto tiesību nošķiršana.)\nPasniedzējs: Kovaļevska\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:19e10c51-8825-427c-966b-23aaf8cc852d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260902T143000
+DTEND;TZID=Europe/Riga:20260902T160000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 1. Ievads administratīvajās tiesībās. (Administratīvo tiesību avoti un iekšējie normatīvie akti. Objektīvās un subjektīvas tiesības. Rīcības brīvība.)\nPasniedzējs: Kovaļevska\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:43b9872e-8e4d-4de9-85bd-4375e5be9e07@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260903T103000
+DTEND;TZID=Europe/Riga:20260903T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Pirkuma līgums\, pušu tiesības un pienākumi\, būtiskās sastāvdaļas\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:5b21110e-f837-4170-989c-d6ac6874674f@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260904T103000
+DTEND;TZID=Europe/Riga:20260904T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 1. temats. Darba tiesību jēdziens\, sistēma un vēsture.\nPasniedzējs: E.Kalniņš\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:1f03fe7e-3e11-4b05-8c4e-b29f358472c0@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260908T083000
+DTEND;TZID=Europe/Riga:20260908T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Pirkuma līgums\, riska un īpašuma tiesību pāreja\, pirkuma blakuslīgumi\nPasniedzējs: J.Kārkliņš
+END:VEVENT
+BEGIN:VEVENT
+UID:955012b5-83b8-4b83-bb5b-28d69f71b817@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260908T103000
+DTEND;TZID=Europe/Riga:20260908T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 2. temats. Darba tiesiskās attiecības (Darba tiesisko attiecību jēdziens un rašanās pamats. Darba tiesisko attiecību raksturojums un veidi. Darba tiesisko attiecību subjekti. Uzņēmuma jēdziens darba tiesībās. Termiņi)\nPasniedzējs: E.Kalniņš
+END:VEVENT
+BEGIN:VEVENT
+UID:ef6c9450-d5ea-45d5-b468-d03cca2e3dc6@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260908T143000
+DTEND;TZID=Europe/Riga:20260908T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Laulības šķiršana bezstrīdus gadījumā. Laulības šķiršana strīdus gadījumā\, laulības neesamība. Laulības šķiršanas un neesamības sekas. Tiesības uz uzturu vai līdzvērtīgu labklājības līmeņa nodrošināšanu.\nPasniedzējs: M.Ābele\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:6f41d630-9983-41b2-be79-0be90627bec9@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260909T083000
+DTEND;TZID=Europe/Riga:20260909T100000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 3. Dzīvojamo telpu īres attiecību pamatnoteikumi.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:7475a7b8-a1f0-4b98-ba44-877431025eaf@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260909T103000
+DTEND;TZID=Europe/Riga:20260909T120000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 4. Dzīvojamo telpu īres attiecību pamatnoteikumi.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:953d1620-90f5-4403-9b0c-97e83536f644@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260909T123000
+DTEND;TZID=Europe/Riga:20260909T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 2. Valsts pārvaldes iekārta un valsts pārvaldes principi.\nPasniedzējs: Kovaļevska\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:601c937c-5df1-4f86-b240-2fbb735050fc@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260909T163000
+DTEND;TZID=Europe/Riga:20260909T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:a806d37c-5564-412f-b6bf-59d194cad309@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260910T103000
+DTEND;TZID=Europe/Riga:20260910T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Pirkuma līgums\, riska un īpašuma tiesību pāreja\, pirkuma blakuslīgumi\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:1a4d19ee-9320-4a88-a196-ab1a7e8dacc2@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260911T083000
+DTEND;TZID=Europe/Riga:20260911T100000
+SUMMARY:Darba tiesības (seminārs)
+DESCRIPTION:Temats: 1.\, 2. temats\nPasniedzējs: E.Kalniņš\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:ba737e14-243d-49bd-83be-d755da30b4a2@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260911T103000
+DTEND;TZID=Europe/Riga:20260911T120000
+SUMMARY:Ģimenes tiesības (seminārs)
+DESCRIPTION:Temats: Seminārs (radniecība\, saderināšanās\, laulības noslēgšana\, laulības atzīšana par neesošu\, laulības šķiršana bezstrīdus un strīdus gadījumā)\nPasniedzējs: A.Reide / M.Ābele\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:dc567a3b-d870-42a5-bf2c-fb3c150f2007@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260915T083000
+DTEND;TZID=Europe/Riga:20260915T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Piegādes līgums\, maiņas līgums\nPasniedzējs: J.Kārkliņš
+END:VEVENT
+BEGIN:VEVENT
+UID:92e2a207-e09a-417d-9eaf-909ffc17f4fa@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260915T143000
+DTEND;TZID=Europe/Riga:20260915T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Laulāto likumiskās mantiskās attiecības. Laulāto mantiskā atbildība par saistībām. Pūrs. Laulāto līgumiskās mantiskās attiecības. Laulāto līgumiskās mantiskās attiecības\, to veidi un rašanās pamati. Laulības līguma forma un līguma noslēgšana. Laulāto mantisko attiecību reģistrs. Laulāto līgumisko mantisko attiecību izbeigšanās.\nPasniedzējs: M.Ābele\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:f56442ef-21ff-49b5-8bca-625f25be5ffe@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260916T083000
+DTEND;TZID=Europe/Riga:20260916T100000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 5. Dzīvojamo telpu īres attiecību pamatnoteikumi.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:034cc0c1-19c1-44d0-a12b-7669fe69e1bf@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260916T103000
+DTEND;TZID=Europe/Riga:20260916T120000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 6. Dzīvojamās telpas īres līguma subjekti\, to savstarpējās attiecības.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:70c26f08-f341-4449-966b-2da73bfe0f70@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260916T123000
+DTEND;TZID=Europe/Riga:20260916T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 2. Valsts pārvaldes iekārta un valsts pārvaldes principi.\nPasniedzējs: Kovaļevska\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ddf869-6e69-4ebc-9836-17830a3dc2b7@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260916T163000
+DTEND;TZID=Europe/Riga:20260916T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:1a5884fb-e2b5-42e9-9510-c88784e10704@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260917T103000
+DTEND;TZID=Europe/Riga:20260917T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Piegādes līgums\, maiņas līgums pušu tiesības un pienākumi\, atbildība\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:749a8ffd-f31a-474d-815b-a6a5d2179c2e@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260918T103000
+DTEND;TZID=Europe/Riga:20260918T120000
+SUMMARY:Ģimenes tiesības (seminārs)
+DESCRIPTION:Temats: Seminārs (laulāto mantiskās attiecības)\nPasniedzējs: A.Reide / M.Ābele\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:ed7886aa-ab5d-4082-982b-62469d0ae03d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260922T083000
+DTEND;TZID=Europe/Riga:20260922T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Uztura līgums\, dāvinājuma līgums\nPasniedzējs: J.Kārkliņš
+END:VEVENT
+BEGIN:VEVENT
+UID:d3dc6650-352a-4331-a2a9-63c7df553c7d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260922T103000
+DTEND;TZID=Europe/Riga:20260922T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 3. temata 1.\, 2. punkts. Darba līguma vispārīgs raksturojums. Darba līguma noslēgšanas sagatavošana\nPasniedzējs: A.Kārkliņa\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa6519b-2159-4e23-87be-5b8dbc7c1f4d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260922T143000
+DTEND;TZID=Europe/Riga:20260922T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Bērnu izcelšanās noteikšana. Paternitātes prezumpcija\, paternitātes brīvprātīga atzīšana un paternitātes noteikšana. Paternitātes apstrīdēšana. Paternitātes fakta konstatēšana (sākums)\nPasniedzējs: M.Ābele\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:404bfd9c-ff76-4252-9221-aedf3a33f4ff@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260922T163000
+DTEND;TZID=Europe/Riga:20260922T180000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 3. temata 3. punkts. Darba līguma noslēgšana\nPasniedzējs: A.Kārkliņa\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:17c2cff4-8a8f-4af8-95fe-918d01fdf0ba@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260923T083000
+DTEND;TZID=Europe/Riga:20260923T100000
+SUMMARY:Dzīvokļu tiesības (kontroldarbs)
+DESCRIPTION:Temats: 7. Dzīvojamās telpas īres līguma izbeigšana.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:bccd3ae2-d9ad-4701-8921-aa80939f5923@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260923T103000
+DTEND;TZID=Europe/Riga:20260923T120000
+SUMMARY:Dzīvokļu tiesības (kontroldarbs)
+DESCRIPTION:Temats: 8. Kontroldarbs par 1.-6.nodarbībās apgūto.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:f56e35e4-c595-4d48-bf80-3569cf84799e@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260923T123000
+DTEND;TZID=Europe/Riga:20260923T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 3. Valsts pārvaldes darbības formas.\nPasniedzējs: Danovskis\nVieta: Visvalža iela 4A\, 401. aud.
+LOCATION:Visvalža iela 4A\, 401. aud.
+END:VEVENT
+BEGIN:VEVENT
+UID:2b806f5c-b975-4686-8d6b-19d4ff0c8b54@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260923T163000
+DTEND;TZID=Europe/Riga:20260923T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:e2e75fb8-f577-40b9-9015-48b917d29982@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260924T103000
+DTEND;TZID=Europe/Riga:20260924T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Uztura līguma\, dāvinājuma līgums\, pušu tiesības un pienākumi\, atbildība\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:bc007d8e-fd96-4a82-b3a5-355f2df9256f@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260925T083000
+DTEND;TZID=Europe/Riga:20260925T100000
+SUMMARY:Darba tiesības (seminārs)
+DESCRIPTION:Temats: 3. temats (1-3\; 4.\, 5. p.)\nPasniedzējs: E.Kalniņš\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:24a62a15-616f-4ca1-99de-5496449092a1@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260929T083000
+DTEND;TZID=Europe/Riga:20260929T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Aizdevuma līgums\, patapinājuma līgums\, glabājuma līgums\nPasniedzējs: J.Kārkliņš
+END:VEVENT
+BEGIN:VEVENT
+UID:31624ac1-2bae-417e-b392-8f14eeaf55be@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260929T143000
+DTEND;TZID=Europe/Riga:20260929T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Bērnu izcelšanās noteikšana. Paternitātes prezumpcija\, paternitātes brīvprātīga atzīšana un paternitātes noteikšana. Paternitātes apstrīdēšana. Paternitātes fakta konstatēšana (turpinājums)\nPasniedzējs: M.Ābele\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:d274d54d-c683-4198-9acf-563b064b8487@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260929T163000
+DTEND;TZID=Europe/Riga:20260929T180000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 3. temata 4. punkts. Darba līgums darbībā\nPasniedzējs: K.Rācenājs
+END:VEVENT
+BEGIN:VEVENT
+UID:663570ce-da75-4873-a260-d83647f457a6@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260930T083000
+DTEND;TZID=Europe/Riga:20260930T100000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 9. Dzīvojamās telpas īres līguma izbeigšana.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:151aefc6-4f4e-4d39-9fda-ce0f4df0c407@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260930T103000
+DTEND;TZID=Europe/Riga:20260930T120000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 10. Dzīvojamās telpas īres līguma izbeigšana.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:e582bc21-0277-4145-84c5-2ab10b8797d0@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260930T123000
+DTEND;TZID=Europe/Riga:20260930T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 3. Valsts pārvaldes darbības formas.\nPasniedzējs: Danovskis\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:70c1107c-a79d-41f4-85d5-bbf89bac08e2@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20260930T163000
+DTEND;TZID=Europe/Riga:20260930T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:f4565cc8-32e2-4c0c-b4b9-0c2e8ae94977@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261001T103000
+DTEND;TZID=Europe/Riga:20261001T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Aizdevuma līgums\, patapinājuma līgums\, glabājuma līgums\, salīdzinājums\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:41e88c05-d407-4875-a454-65cb66fd876d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261002T103000
+DTEND;TZID=Europe/Riga:20261002T120000
+SUMMARY:Ģimenes tiesības (seminārs)
+DESCRIPTION:Temats: Seminārs (bērna izcelšanās noteikšana)\nPasniedzējs: A.Reide / M.Ābele\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:67f3d6d6-1519-42ea-85fb-ea2cdeed6d58@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261006T083000
+DTEND;TZID=Europe/Riga:20261006T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Sabiedrības līgums\, komisijas līgums\nPasniedzējs: J.Kārkliņš
+END:VEVENT
+BEGIN:VEVENT
+UID:75f0423b-68ab-4714-87a4-ee86c99640c9@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261006T143000
+DTEND;TZID=Europe/Riga:20261006T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Adopcijas jēdziens un nozīme. Adopcijas noteikumi. Adopcijas kārtība. Bērnu adopcija uz ārvalstīm. Adoptētās personas dzimšanas reģistra papildināšana adopcijas sakarā. Adopcijas tiesiskās sekas. Bāriņtiesu kompetence adopcijas lietu kārtošanā. Adopcijas noslēpums.\nPasniedzējs: A.Reide\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:82dc7226-bcb6-42bc-bb22-0cdc794f3859@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261006T163000
+DTEND;TZID=Europe/Riga:20261006T180000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 3. temata 4. punkts. Darba līgums darbībā\nPasniedzējs: K.Rācenājs
+END:VEVENT
+BEGIN:VEVENT
+UID:9e51ae0c-b007-45d6-8c7d-d76825388885@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261007T083000
+DTEND;TZID=Europe/Riga:20261007T100000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 11. Dzīvojamās telpas īres līguma izbeigšana.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:4098c124-b85a-4f68-ae2c-c0b54926aedc@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261007T103000
+DTEND;TZID=Europe/Riga:20261007T120000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 12. Dzīvojamo telpu jautājumi attiecībā uz valsti un pašvaldībām.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:f310f3fd-8f0a-4809-af54-03a4741f5c81@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261007T123000
+DTEND;TZID=Europe/Riga:20261007T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 3. Valsts pārvaldes darbības formas.\nPasniedzējs: Danovskis\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:409bfab6-de19-41e7-b7e9-4f0e2efca48a@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261007T163000
+DTEND;TZID=Europe/Riga:20261007T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:066c1e1e-b135-44be-a141-5bf8b751193c@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261008T103000
+DTEND;TZID=Europe/Riga:20261008T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Sabiedrības līgums\, komisijas līgums\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:732d211c-6a0c-4450-84a2-3ee53361b454@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261009T083000
+DTEND;TZID=Europe/Riga:20261009T100000
+SUMMARY:Darba tiesības (seminārs)
+DESCRIPTION:Temats: 3. temats (1-3\; 4.\, 5. p.)\nPasniedzējs: E.Kalniņš\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:bc22c8da-f1c7-4894-b8a6-05a9a48afb8c@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261009T123000
+DTEND;TZID=Europe/Riga:20261009T140000
+SUMMARY:Ģimenes tiesības (kontroldarbs)
+DESCRIPTION:Temats: Kontroldarbs\nPasniedzējs: A.Reide / M.Ābele\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:02bef167-f3d1-494b-9ae9-e0288ec8c65a@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261013T083000
+DTEND;TZID=Europe/Riga:20261013T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Prasījumi no darba attiecībām\, uzņēmuma līgums\nPasniedzējs: J.Kārkliņš
+END:VEVENT
+BEGIN:VEVENT
+UID:48c8132c-1543-449c-ac9f-c2b24215ead8@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261013T143000
+DTEND;TZID=Europe/Riga:20261013T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Vecāku un bērnu personisko tiesību un pienākumu pamatprincipi. Aizgādība\, tās jēdziens un saturs. Bērnu aprūpes un aizgādības realizēšana. Saskarsmes jēdziens. Bērnu\, vecāku\, vecvecāku savstarpējās apgādāšanas pienākums. Aizgādības tiesību izbeigšanās un aprobežošana.\nPasniedzējs: M.Ābele\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:be8fe1a4-02db-4182-8275-56921b0d6353@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261013T163000
+DTEND;TZID=Europe/Riga:20261013T180000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 3. temata 4. punkts. Darba līgums darbībā\nPasniedzējs: K.Rācenājs
+END:VEVENT
+BEGIN:VEVENT
+UID:b69e792c-321b-4355-b96a-76b53d05e8e6@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261014T083000
+DTEND;TZID=Europe/Riga:20261014T100000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 13. Dzīvokļa īpašums – izveidošana\, jēdziens\, pārvaldīšana\, apsaimniekošana.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:422ac47c-efb8-4b02-aed1-5edc8dccd754@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261014T103000
+DTEND;TZID=Europe/Riga:20261014T120000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 14. Dzīvokļa īpašums – izveidošana\, jēdziens\, pārvaldīšana\, apsaimniekošana.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:c1b89d33-0748-45a0-ae3a-7ab3d15ad9d8@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261014T123000
+DTEND;TZID=Europe/Riga:20261014T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 4. Deleģēšana\, sabiedrības līdzdarbība un sadarbība valsts pārvaldē.\nPasniedzējs: Kovaļevska\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:50e435c0-ce72-481c-9581-78de6b1e9276@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261014T163000
+DTEND;TZID=Europe/Riga:20261014T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:c07cc64f-32a0-4433-9817-4d77734c2101@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261015T103000
+DTEND;TZID=Europe/Riga:20261015T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Prasījumi no darba attiecībām\, uzņēmuma līgums\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:2a813deb-0687-4272-9e2b-54cc61ea7550@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261020T083000
+DTEND;TZID=Europe/Riga:20261020T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Radošā darba līgumi. Būvniecības līgums\nPasniedzējs: J.Kārkliņš
+END:VEVENT
+BEGIN:VEVENT
+UID:53fd83b4-894b-414f-bf0a-7498de0624a8@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261020T103000
+DTEND;TZID=Europe/Riga:20261020T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 3. temata 5.\, 6. punkts. Darba līguma grozīšana. Darba tiesisko attiecību izbeigšanās\nPasniedzējs: A.Kārkliņa
+END:VEVENT
+BEGIN:VEVENT
+UID:ca5a2ff9-de70-440c-9c14-371baf430011@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261020T143000
+DTEND;TZID=Europe/Riga:20261020T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Vecāku un bērnu mantiskās attiecības. Bērnu mantas pārvaldīšanas tiesības\, darījumi par bērna mantu. Bērna brīvā manta. Audžu ģimene un audžuvecāki. Bāriņtiesu kompetence strīdu izšķiršanā.\nPasniedzējs: A.Reide\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:d142d326-8b9f-4f44-84a1-ac5dcc106f86@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261021T083000
+DTEND;TZID=Europe/Riga:20261021T100000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 15. Dzīvokļa īpašums – izveidošana\, jēdziens\, pārvaldīšana\, apsaimniekošana.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:d50084f8-de5f-4ae1-bee7-e93de0f0453f@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261021T103000
+DTEND;TZID=Europe/Riga:20261021T120000
+SUMMARY:Dzīvokļu tiesības (lekcija)
+DESCRIPTION:Temats: 16. Nekustamā īpašuma atbrīvošana.\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:7d78145f-48d8-49ec-b438-c242eac627ea@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261021T123000
+DTEND;TZID=Europe/Riga:20261021T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 5. Pašvaldības. (Pašvaldības jēdziens. Pašvaldību veidi Latvijā. Pašvaldību kompetence. Autonomā kompetence. Uzdotā jeb deleģētā kompetence.)\nPasniedzējs: Kovaļevska\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:1e92f5bb-1a78-4bbd-b7b8-ffb79770bff7@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261021T163000
+DTEND;TZID=Europe/Riga:20261021T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:7fc57075-8e56-4381-9127-dd448cb2d237@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261022T083000
+DTEND;TZID=Europe/Riga:20261022T100000
+SUMMARY:Darba tiesības (kontroldarbs)
+DESCRIPTION:Temats: 1. kontroldarbs (no 1. temata līdz 3. temata 4.p.)\nPasniedzējs: E.Kalniņš\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:16464e39-abd8-4f9a-a690-233b2e2b7f61@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261022T103000
+DTEND;TZID=Europe/Riga:20261022T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Būvniecības līgums\, līgumi radošā darba jomā\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:4f881de1-ea48-45be-b90d-4004b3ab4a53@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261027T083000
+DTEND;TZID=Europe/Riga:20261027T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Pārvadājuma līgums\nPasniedzējs: P.Zeņķis
+END:VEVENT
+BEGIN:VEVENT
+UID:d2cd01b3-b058-4257-b567-8ce2f9fe0858@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261027T103000
+DTEND;TZID=Europe/Riga:20261027T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 3. temata 6. punkts. Darba tiesisko attiecību izbeigšanās\nPasniedzējs: A.Kārkliņa
+END:VEVENT
+BEGIN:VEVENT
+UID:2fd6ec16-a449-49b8-85fb-65f2a81fb5d6@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261027T143000
+DTEND;TZID=Europe/Riga:20261027T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Aizbildnības un aizgādnības jēdziens\, uzdevumi un veidi. Aizbildnības un aizgādnības iestādes. Aizbildnības nodibināšanās un izbeigšanās. Aizgādnības nodibināšana. Aizgādnība pār promesošo un pazudušo personu mantu. Aizgādņa iecelšana un aizgādnības izbeigšanās\nPasniedzējs: A.Reide\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:c0255d9a-8713-4419-aed5-044f7725a8ad@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261028T083000
+DTEND;TZID=Europe/Riga:20261028T100000
+SUMMARY:Intelektuālā īpašuma tiesības (lekcija)
+DESCRIPTION:Temats: 1. Intelektuālā īpašuma tiesību raksturojums: būtība\, svarīgākie jēdzieni (jēdzienu sistēma) un nozīmīgie principi\, regulējums starptautiskā\, reģionālā un nacionālā līmenī\, intelektuālā īpašuma tiesību objektu raksturojums kopsakarā ar radošās izpausmes veidiem.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:40e3f3c9-9155-400a-b912-823eff77ebc3@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261028T103000
+DTEND;TZID=Europe/Riga:20261028T120000
+SUMMARY:Intelektuālā īpašuma tiesības (seminārs)
+DESCRIPTION:Temats: 1. Intelektuālā īpašuma tiesību raksturojums: būtība\, svarīgākie jēdzieni (jēdzienu sistēma) un nozīmīgie principi\, regulējums starptautiskā\, reģionālā un nacionālā līmenī\, intelektuālā īpašuma tiesību objektu raksturojums kopsakarā ar radošās izpausmes veidiem.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:a2293e0f-5f78-4f07-b915-9a5787c072be@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261028T123000
+DTEND;TZID=Europe/Riga:20261028T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 5. Pašvaldības. (Pašvaldību institucionālā sistēma. Pašvaldības pieņemto lēmumu veidi. Pašvaldības darbības kontrole.)\nPasniedzējs: Kovaļevska\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:8d7fa739-0c81-404d-97d6-106c4efe6182@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261028T163000
+DTEND;TZID=Europe/Riga:20261028T180000
+SUMMARY:Administratīvās tiesības (kontroldarbs)
+DESCRIPTION:Temats: 1. kontroldarbs (1.-3. temats)
+END:VEVENT
+BEGIN:VEVENT
+UID:6573d80b-6f2a-413d-8ffb-aa8fb230c12d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261028T163000
+DTEND;TZID=Europe/Riga:20261028T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:7c56c874-2d14-44bc-9cfb-ebca6083092c@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261029T103000
+DTEND;TZID=Europe/Riga:20261029T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Pārvadājuma līgums\, līdzēji\, tiesības un pienākumi\, atbildība\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:a28ec713-3a5c-4e66-9ce4-20f9b9ac93fe@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261030T103000
+DTEND;TZID=Europe/Riga:20261030T120000
+SUMMARY:Ģimenes tiesības (seminārs)
+DESCRIPTION:Temats: Seminārs (vecāku un bērnu personiskās tiesības un pienākumi\, vecāku un bērnu mantiskās tiesības\, aizgādības tiesības)\nPasniedzējs: A.Reide / M.Ābele\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:8951f4f1-0b49-4648-8730-5a8b74a9bcae@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261030T181500
+DTEND;TZID=Europe/Riga:20261030T194500
+SUMMARY:Ģimenes tiesības (kontroldarbs)
+DESCRIPTION:Temats: Kontroldarba 2. rakstīšanas reize\nPasniedzējs: A.Reide / M.Ābele
+END:VEVENT
+BEGIN:VEVENT
+UID:59370133-4f3a-427d-9ff3-8b5fd2ebaf96@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261103T083000
+DTEND;TZID=Europe/Riga:20261103T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Nomas un īres līgums\nPasniedzējs: P.Zeņķis
+END:VEVENT
+BEGIN:VEVENT
+UID:871603b1-a4b3-4451-beeb-ffe36291a6cf@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261103T103000
+DTEND;TZID=Europe/Riga:20261103T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 3. temata 6. punkts. Darba tiesisko attiecību izbeigšanās\nPasniedzējs: A.Kārkliņa
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd3b920-3c0b-47db-aa39-00a6c858eaa1@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261103T143000
+DTEND;TZID=Europe/Riga:20261103T160000
+SUMMARY:Ģimenes tiesības (lekcija)
+DESCRIPTION:Temats: Civilstāvokļu aktu jēdziens\, reģistri un to veidi. Civilstāvokļa aktu reģistru ierakstu papildināšana\, labošana un anulēšana. Vārda\, uzvārda un tautības maiņa\, to ierakstu apstrīdēšana. Civilstāvokļu aktu reģistru glabāšana. Dzimtsarakstu nodaļas\, to organizācija un funkcijas\nPasniedzējs: A.Reide\nVieta: MS Teams
+LOCATION:MS Teams
+END:VEVENT
+BEGIN:VEVENT
+UID:0ba7ba81-1ff1-40e4-8d94-898908224279@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261104T083000
+DTEND;TZID=Europe/Riga:20261104T100000
+SUMMARY:Intelektuālā īpašuma tiesības (lekcija)
+DESCRIPTION:Temats: 2. Preču un pakalpojumu apzīmējumi (jeb atšķirības zīmes): jēdziens\, veidi un aizsardzība dažādos regulējuma līmeņos.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3455c0-051b-45c4-ab60-3661f032bb7c@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261104T103000
+DTEND;TZID=Europe/Riga:20261104T120000
+SUMMARY:Intelektuālā īpašuma tiesības (seminārs)
+DESCRIPTION:Temats: 2. Preču un pakalpojumu apzīmējumi (jeb atšķirības zīmes): jēdziens\, veidi un aizsardzība dažādos regulējuma līmeņos.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:8422d7cb-504f-46fe-bd29-a5201bd96c0c@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261104T123000
+DTEND;TZID=Europe/Riga:20261104T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 6. Valsts dienests. (Valsts dienesta jēdziens. Valsts dienesta vēsturiskā attīstība. Valsts civildienesta jēdziens\, tā uzdevumi un tiesiskais regulējums.)\nPasniedzējs: Danovskis\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e960ed-10e9-4229-874e-d2108f616695@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261104T163000
+DTEND;TZID=Europe/Riga:20261104T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:b85d556d-ef41-4541-aae5-3f2b6c92f804@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261105T103000
+DTEND;TZID=Europe/Riga:20261105T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Nomas un īres līgums\, apdrošināšanas līgums\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:2388aa57-cff8-4b87-8810-4c1061916a7f@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261106T083000
+DTEND;TZID=Europe/Riga:20261106T100000
+SUMMARY:Darba tiesības (seminārs)
+DESCRIPTION:Temats: 3. temats (5.\, 6. punkts)\nPasniedzējs: E.Kalniņš\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:0fa4b7c4-1316-451b-917a-174c82297b1d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261106T103000
+DTEND;TZID=Europe/Riga:20261106T120000
+SUMMARY:Ģimenes tiesības (seminārs)
+DESCRIPTION:Temats: Seminārs (aizbildnība\, aizgādnība\, civilstāvokļu akti un dzimtsarakstu nodaļas).\nPasniedzējs: A.Reide / M.Ābele\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:df70150d-5e1e-46df-b26a-bbe68e7198ea@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261110T083000
+DTEND;TZID=Europe/Riga:20261110T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Norēķini\, darījuma konts\, vērtspapīri\nPasniedzējs: P.Zeņķis
+END:VEVENT
+BEGIN:VEVENT
+UID:6b1fd04e-3be7-49ad-b353-a930d0c6fbb7@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261110T163000
+DTEND;TZID=Europe/Riga:20261110T180000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 4. temats. Darba laiks un atpūtas laiks\nPasniedzējs: K.Rācenājs
+END:VEVENT
+BEGIN:VEVENT
+UID:2af4fd43-e292-4b15-8f99-154c4be45c6f@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261110T181500
+DTEND;TZID=Europe/Riga:20261110T194500
+SUMMARY:Administratīvās tiesības (kontroldarbs)
+DESCRIPTION:Temats: 1. kontroldarba atkārtota rakstīšana
+END:VEVENT
+BEGIN:VEVENT
+UID:24d60a3c-7102-435a-841a-2ac6a74f2be9@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261111T083000
+DTEND;TZID=Europe/Riga:20261111T100000
+SUMMARY:Intelektuālā īpašuma tiesības (lekcija)
+DESCRIPTION:Temats: 3. Preces ārējais izskats\, tā aizsardzības veidi dažādos regulējuma līmeņos.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:20618ce5-bb80-47dc-80ba-5aff416e81d5@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261111T103000
+DTEND;TZID=Europe/Riga:20261111T120000
+SUMMARY:Intelektuālā īpašuma tiesības (seminārs)
+DESCRIPTION:Temats: 3. Preces ārējais izskats\, tā aizsardzības veidi dažādos regulējuma līmeņos.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:324737a0-b754-45e9-841c-902e2ef0711f@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261111T123000
+DTEND;TZID=Europe/Riga:20261111T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 6. Valsts dienests. (Disciplinārās atbildības jēdziens. Valsts civildienesta ierēdņa atbildības regulējums. Interešu konflikta novēršana valsts amatpersonu darbībā.)\nPasniedzējs: Danovskis\nVieta: Visvalža iela 4A\, 401. aud.
+LOCATION:Visvalža iela 4A\, 401. aud.
+END:VEVENT
+BEGIN:VEVENT
+UID:b09519e8-41d3-4c2d-87c9-20d846f3ad1d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261111T163000
+DTEND;TZID=Europe/Riga:20261111T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:4dc62e6f-78de-4c54-b703-8b15219c4a60@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261112T103000
+DTEND;TZID=Europe/Riga:20261112T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Norēķini\, vērtspapīri\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:0f2aef40-a31d-450f-b8a5-5f41dd687fa0@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261113T123000
+DTEND;TZID=Europe/Riga:20261113T143000
+SUMMARY:Ģimenes tiesības (eksāmens)
+DESCRIPTION:Temats: Eksāmens\nPasniedzējs: A.Reide / M.Ābele\nVieta: Klātienē
+LOCATION:Klātienē
+END:VEVENT
+BEGIN:VEVENT
+UID:a80caed9-5840-4fce-b049-14286da64030@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261117T083000
+DTEND;TZID=Europe/Riga:20261117T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Apdrošināšanas līgums\nPasniedzējs: P.Zeņķis
+END:VEVENT
+BEGIN:VEVENT
+UID:061f8bdc-5e3d-4b4c-985b-d5776cf9c1a7@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261117T103000
+DTEND;TZID=Europe/Riga:20261117T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 4. temats. Darba laiks un atpūtas laiks\nPasniedzējs: K.Rācenājs
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e64787-a1fc-4c80-8980-d0fb1c5ae844@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261119T103000
+DTEND;TZID=Europe/Riga:20261119T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Apdrošināšanas līgums\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:95f34564-659c-4f2c-acb2-c65cc727d807@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261120T083000
+DTEND;TZID=Europe/Riga:20261120T100000
+SUMMARY:Darba tiesības (seminārs)
+DESCRIPTION:Temats: 4. un 5. temats\nPasniedzējs: E.Kalniņš\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:a81f971f-6491-4462-b87a-967ae1282124@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261124T083000
+DTEND;TZID=Europe/Riga:20261124T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Delikti\, deliktatbildība\, tās pamats\, deliktu veidi. Miesas bojājumi\nPasniedzējs: A.Bitāns
+END:VEVENT
+BEGIN:VEVENT
+UID:d328ce7c-e598-437e-b8c9-b6f175ff5473@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261124T163000
+DTEND;TZID=Europe/Riga:20261124T180000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 5. temats. Darba samaksa\nPasniedzējs: K.Rācenājs
+END:VEVENT
+BEGIN:VEVENT
+UID:e5095c90-e899-4acf-a2f0-7d761ec9865d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261125T083000
+DTEND;TZID=Europe/Riga:20261125T100000
+SUMMARY:Intelektuālā īpašuma tiesības (lekcija)
+DESCRIPTION:Temats: 4. Izgudrojums\, tā aizsardzības veidi dažādos regulējuma līmeņos.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:baa651c9-eabc-43d1-9cb7-55cb5513ed14@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261125T103000
+DTEND;TZID=Europe/Riga:20261125T120000
+SUMMARY:Intelektuālā īpašuma tiesības (seminārs)
+DESCRIPTION:Temats: 4. Izgudrojums\, tā aizsardzības veidi dažādos regulējuma līmeņos.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:14902edc-2b68-4f05-b3aa-ea97b1e32d36@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261125T123000
+DTEND;TZID=Europe/Riga:20261125T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 7. Administratīvā atbildība\nPasniedzējs: Danovskis\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:a670e468-c88b-4bbc-9b2b-0baf466dd048@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261125T163000
+DTEND;TZID=Europe/Riga:20261125T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:f2a16a2e-73ce-40af-91ff-e7b874d5f834@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261126T103000
+DTEND;TZID=Europe/Riga:20261126T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Delikti\, deliktatbildība\, tās pamats\, deliktu veidi. Miesas bojājumi\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:81a38dd7-f674-4258-ac76-dfdb94132d2d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261201T083000
+DTEND;TZID=Europe/Riga:20261201T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Aizskārums pret veselību\, dzīvību\, brīvību\, dzimumneaizskaramību. Goda un cieņas aizskārums\nPasniedzējs: A.Bitāns
+END:VEVENT
+BEGIN:VEVENT
+UID:0131a400-d496-4499-a06c-5990124aa328@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261201T103000
+DTEND;TZID=Europe/Riga:20261201T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 6. temats. Darba drošība un aizsardzība\nPasniedzējs: Vieslektors/A.Kārkliņa
+END:VEVENT
+BEGIN:VEVENT
+UID:f13120c4-0a07-4401-bb0e-654e5f1419db@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261202T083000
+DTEND;TZID=Europe/Riga:20261202T100000
+SUMMARY:Intelektuālā īpašuma tiesības (lekcija)
+DESCRIPTION:Temats: 5. Autora darbs un tam radniecīgas radošās izpausmes veidi (blakus tiesības\, datubāzu sui generis tiesības) un to aizsardzība\nPasniedzējs: S.Zalāne\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:e068cdf6-d376-46ee-ab19-2b41d221bc23@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261202T103000
+DTEND;TZID=Europe/Riga:20261202T120000
+SUMMARY:Intelektuālā īpašuma tiesības (kontroldarbs)
+DESCRIPTION:Temats: 5. Autora darbs. Semināra otrajā daļā – kontroldarbs (par tēmām Nr. 1-4).\nPasniedzējs: S.Zalāne\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:c63748c8-88c7-4378-a87a-6fd060fb67f3@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261202T123000
+DTEND;TZID=Europe/Riga:20261202T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 7. Administratīvā atbildība\nPasniedzējs: Danovskis\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:4e7a43a2-3250-4b8c-bd26-233f46e666db@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261202T163000
+DTEND;TZID=Europe/Riga:20261202T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:e14a5661-6baa-4393-8d1f-b6383ce34e3d@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261203T083000
+DTEND;TZID=Europe/Riga:20261203T100000
+SUMMARY:Darba tiesības (kontroldarbs)
+DESCRIPTION:Temats: 2. kontroldarbs (3.5.-5.temats)\nPasniedzējs: E.Kalniņš\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:d3a06ad3-f1b7-42f1-8a74-013a9a40a6f8@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261203T103000
+DTEND;TZID=Europe/Riga:20261203T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Tiesu izspēle\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:ab54b7a8-8881-41dd-b708-4ff04f87bbb8@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261208T083000
+DTEND;TZID=Europe/Riga:20261208T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Atbildība par paaugstinātas bīstamības avota (PBA) nodarīto kaitējumu\, stingrā atbildība\, mantas prettiesisks bojājums\nPasniedzējs: A.Bitāns
+END:VEVENT
+BEGIN:VEVENT
+UID:c6cd0ddc-c3f4-4dc1-b8e5-dbec3639eac3@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261208T163000
+DTEND;TZID=Europe/Riga:20261208T180000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 7. temats. Sociālais dialogs\, darba koplīgumi\nPasniedzējs: K.Rācenājs
+END:VEVENT
+BEGIN:VEVENT
+UID:6bb50f47-8fc5-44c2-a70e-c1c85faefbbc@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261209T083000
+DTEND;TZID=Europe/Riga:20261209T100000
+SUMMARY:Intelektuālā īpašuma tiesības (lekcija)
+DESCRIPTION:Temats: 6. Autora darbs un tam radniecīgas radošās izpausmes veidi (turpin.).\nPasniedzējs: S.Zalāne\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:85ee79d4-1f3b-419e-8efb-bf3e37eb5b19@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261209T103000
+DTEND;TZID=Europe/Riga:20261209T120000
+SUMMARY:Intelektuālā īpašuma tiesības (seminārs)
+DESCRIPTION:Temats: 6. Autora darbs un tam radniecīgas radošās izpausmes veidi (turpin.).\nPasniedzējs: S.Zalāne\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:2c48bd8a-3bce-4c12-946d-5989366e094b@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261209T123000
+DTEND;TZID=Europe/Riga:20261209T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 8. Publisko lietu tiesības\nPasniedzējs: Danovskis\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:19319c9e-9728-45a5-b9ab-ded1c931ab76@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261209T163000
+DTEND;TZID=Europe/Riga:20261209T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:d51d2e7a-eb4c-464d-ba69-9a0d65e96d3e@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261210T103000
+DTEND;TZID=Europe/Riga:20261210T120000
+SUMMARY:Saistību tiesības. Sevišķā daļa (seminārs)
+DESCRIPTION:Temats: Gala noslēguma seminārs par neskaidriem jautājumiem\nVieta: Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 19. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:e8cfc558-52a8-4f2b-816f-67c6a676c231@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261215T083000
+DTEND;TZID=Europe/Riga:20261215T100000
+SUMMARY:Saistību tiesības. Sevišķā daļa (lekcija)
+DESCRIPTION:Temats: Dzīvnieku nodarīts kaitējums\, atbildība par citām personām\, kvazidelikti. Netaisna iedzīvošanās\nPasniedzējs: A.Bitāns
+END:VEVENT
+BEGIN:VEVENT
+UID:aac0dd32-c869-4b56-8be3-fcdcf619ae98@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261215T103000
+DTEND;TZID=Europe/Riga:20261215T120000
+SUMMARY:Darba tiesības (lekcija)
+DESCRIPTION:Temats: 8. temats. Darba strīdi\nPasniedzējs: E.Kalniņš
+END:VEVENT
+BEGIN:VEVENT
+UID:633d5cc5-e4d0-4c2e-8d0b-a9a3a0fad131@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261216T083000
+DTEND;TZID=Europe/Riga:20261216T100000
+SUMMARY:Intelektuālā īpašuma tiesības (lekcija)
+DESCRIPTION:Temats: 7. Līgumi\, kuri tiek slēgti saistībā ar intelektuālā īpašuma tiesībām. Intelektuālā īpašuma tiesību pārkāpums un tā novēršana.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:35b08478-2fe9-4522-b418-57655b197a42@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261216T103000
+DTEND;TZID=Europe/Riga:20261216T120000
+SUMMARY:Intelektuālā īpašuma tiesības (seminārs)
+DESCRIPTION:Temats: 7. Līgumi\, kuri tiek slēgti saistībā ar intelektuālā īpašuma tiesībām. Intelektuālā īpašuma tiesību pārkāpums un tā novēršana.\nPasniedzējs: V.Mantrovs\nVieta: Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, 9. auditorija (2. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:e747cd9f-3bf2-4300-ac69-70a563999a90@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261216T123000
+DTEND;TZID=Europe/Riga:20261216T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 9. Valsts pārvaldes darbības iekšējā un ārējā izvērtēšana. 10. Sabiedrības līdzdalības veidi un to savstarpēja nošķiršana. (Tiesības vērsties valsts iestādēs ar iesniegumu. Iesniegumu likuma\, Informācijas atklātības likuma un Administratīvā procesa likuma mijiedarbība.)\nPasniedzējs: Nagle\nVieta: Visvalža iela 4A\, 401. aud.
+LOCATION:Visvalža iela 4A\, 401. aud.
+END:VEVENT
+BEGIN:VEVENT
+UID:6fd5885c-2394-4123-9e74-25d8d6467d12@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261216T163000
+DTEND;TZID=Europe/Riga:20261216T180000
+SUMMARY:Administratīvās tiesības (kontroldarbs)
+DESCRIPTION:Temats: 2. kontroldarbs (4.-7. temats)
+END:VEVENT
+BEGIN:VEVENT
+UID:6c54a92a-eb1d-4dbc-a5b3-f6d73da33acc@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261216T163000
+DTEND;TZID=Europe/Riga:20261216T180000
+SUMMARY:Administratīvās tiesības (seminārs)
+DESCRIPTION:Temats: Semināra tematus nosaka docētājs atbilstoši nodarbību grafikam un kursa aprakstam.\nVieta: Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 21. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd9e590-03d5-4cea-bd39-0faa86b37836@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261218T083000
+DTEND;TZID=Europe/Riga:20261218T100000
+SUMMARY:Darba tiesības (seminārs)
+DESCRIPTION:Temats: Noslēguma seminārs par studiju kursa vielu\nPasniedzējs: E.Kalniņš\nVieta: Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+LOCATION:Raiņa bulvāris 19\, 30. auditorija (3. stāvs)
+END:VEVENT
+BEGIN:VEVENT
+UID:148c9d83-8f4c-4a35-918d-0e65571fbc72@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261222T181500
+DTEND;TZID=Europe/Riga:20261222T194500
+SUMMARY:Administratīvās tiesības (kontroldarbs)
+DESCRIPTION:Temats: 2. kontroldarba atkārtota rakstīšana
+END:VEVENT
+BEGIN:VEVENT
+UID:e28d60ed-303e-4f82-899f-fc434e789aad@lu-calendar
+DTSTAMP:20260827T083719Z
+DTSTART;TZID=Europe/Riga:20261223T123000
+DTEND;TZID=Europe/Riga:20261223T140000
+SUMMARY:Administratīvās tiesības (lekcija)
+DESCRIPTION:Temats: 11. Iesniegumu izskatīšana\, informācijas atklātība un datu aizsardzība valsts pārvaldē. (Iesniegumu izskatīšanas regulējums. Informācijas pieejamības regulējums. Uzziņas jēdziens. Uzziņas pieprasīšanas un izdošanas kārtība un tiesiskās sekas.)\nPasniedzējs: Nagle\nVieta: Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+LOCATION:Raiņa bulvāris 19\, Lielā Aula (2. stāvs)
+END:VEVENT
+END:VCALENDAR
